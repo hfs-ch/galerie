@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie Interactive - Coursera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Galerie Interactive de Photos</h1>
+        <p>Survolez une image pour la voir ici !</p>
+    </header>
+
+    <!-- Zone principale de prévisualisation -->
+    <div id="image" class="preview">
+        Hover over an image below to display here
+    </div>
+
+    <!-- Galerie d'images -->
+    <div class="gallery">
+        <img src="https://via.placeholder.com/150/FF6347/FFFFFF?text=Rouge" alt="Rouge vibrant" 
+             onmouseover="upDate(this);" onmouseout="unDo();">
+        <img src="https://via.placeholder.com/150/3CB371/FFFFFF?text=Vert" alt="Vert frais" 
+             onmouseover="upDate(this);" onmouseout="unDo();">
+        <img src="https://via.placeholder.com/150/1E90FF/FFFFFF?text=Bleu" alt="Bleu intense" 
+             onmouseover="upDate(this);" onmouseout="unDo();">
+        <img src="https://via.placeholder.com/150/FFD700/FFFFFF?text=Jaune" alt="Jaune éclatant" 
+             onmouseover="upDate(this);" onmouseout="unDo();">
+    </div>
+
+    <footer>
+        <p>Projet réalisé pour Coursera - Certification</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
